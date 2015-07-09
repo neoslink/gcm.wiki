@@ -1,2 +1,0 @@
-# Generador Congruencial Mixto
-
